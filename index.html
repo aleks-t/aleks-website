@@ -407,7 +407,7 @@ function randomBook(){
  document.querySelector('#book-title').textContent=book.title.replace(/\s*[(\[]?(?:ISBN[-: \d]*)?97[89](?:[- ]?\d){10}[)\]]?/gi,'').trim()
  document.querySelector('#book-author').textContent=book.author
 }
-document.querySelector('.book-next').onclick=e=>{e.preventDefault();randomBook()}
+document.querySelector('[data-page="bookshelf"] .book-next').onclick=e=>{e.preventDefault();randomBook()}
 randomBook()
 let emailCopied = false
 let emailTimer
