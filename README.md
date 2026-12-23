@@ -1,11 +1,12 @@
-# Aleks Website — Project Hair V2
+# Aleks Tsatskin — Personal Website
 
-Aleks Tsatskin's one-page personal site: a short intro, a bio, a bookshelf, and a portrait that changes hairstyle when you click it.
+Aleks Tsatskin's personal site: a short intro, a bio, a bookshelf, and a portrait that changes hairstyle when you click it.
 
 ## Where it is
 
 - **Folder:** `Desktop/aleks-website`
 - **The site:** `index.html`. Text, styles, drawings and code are all in this one file. Double-click it to open it.
+- **`public/experience/index.html`:** indexable professional experience and selected programs.
 - **Deployment:** GitHub Pages builds the site on pushes to `main`, using the existing custom domain.
 
 Run `npm run build` to prepare the site for GitHub Pages. The output is in `dist/`.
