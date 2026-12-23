@@ -63,8 +63,9 @@ p,h1{font-size:clamp(24px,3.34vw,54px);letter-spacing:-.041em;line-height:1.22;m
 figure{width:29%;flex:none;position:relative;margin:0;text-align:center}
 figcaption{position:absolute;bottom:calc(100% + 18px);left:50%;transform:translateX(-50%);width:max(100%,260px);font-size:clamp(16px,1.3vw,21px);line-height:1.28;letter-spacing:-.025em}
 strong{display:block;font-weight:600}
-button{width:100%;display:block;color:inherit;background:none;padding:0;border:0;cursor:pointer;touch-action:manipulation;font:inherit}
+button{width:100%;display:block;color:inherit;background:none;padding:0;border:0;cursor:pointer;touch-action:manipulation;font:inherit;-webkit-tap-highlight-color:transparent}
 svg{display:block;width:100%;overflow:visible}
+button:focus:not(:focus-visible){outline:none}
 button:focus-visible{outline:2px dashed;outline-offset:6px}
 figcaption{opacity:0;pointer-events:none;transition:opacity .15s ease;text-wrap:balance}
 figure:has(button:focus-visible) figcaption,figure.revealed figcaption{opacity:1}
