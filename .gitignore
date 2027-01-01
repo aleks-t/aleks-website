@@ -1,0 +1,6 @@
+node_modules
+dist
+.DS_Store
+books-ignore.json*
+books-seen.json*
+Apple Books*.json
